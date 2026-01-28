@@ -1,0 +1,175 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "repasoMPI",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "repasoMpi_punto_punto::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-repasoMpi_punto_punto-Debug-458ab16af2660543179a.json",
+					"name" : "repasoMpi_punto_punto",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "repaso_mpi_colectivo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-repaso_mpi_colectivo-Debug-431478df00784ee9257f.json",
+					"name" : "repaso_mpi_colectivo",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Release-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "repasoMPI",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "repasoMpi_punto_punto::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-repasoMpi_punto_punto-Release-305b6ec4163b74eb908b.json",
+					"name" : "repasoMpi_punto_punto",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "repaso_mpi_colectivo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-repaso_mpi_colectivo-Release-526ac19264ff1dc56cd0.json",
+					"name" : "repaso_mpi_colectivo",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-RelWithDebInfo-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "repasoMPI",
+					"targetIndexes" : 
+					[
+						0,
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "repasoMpi_punto_punto::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-repasoMpi_punto_punto-RelWithDebInfo-e1c4420bed668461b573.json",
+					"name" : "repasoMpi_punto_punto",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "repaso_mpi_colectivo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-repaso_mpi_colectivo-RelWithDebInfo-67668f6146ffdb41275d.json",
+					"name" : "repaso_mpi_colectivo",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/tools/Proyectos/mpi_repaso_1/build",
+		"source" : "C:/tools/Proyectos/mpi_repaso_1"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

@@ -1,0 +1,7 @@
+# ninja log v7
+13	3660	7911644747739049	CMakeFiles/repaso_mpi_colectivo.dir/Debug/main_colectivo.cpp.obj	4cc65f86a3fa3e92
+58	5759	7911633205296272	CMakeFiles/repasoMpi_punto_punto.dir/Debug/main.cpp.obj	a1872b5bb33ff191
+5759	10330	7911633262302614	Debug/repasoMpi_punto_punto.exe	9f622d64e75994cd
+3663	7280	7911644784237063	Debug/repaso_mpi_colectivo.exe	c108979db6e82d95
+100	1958	7911633205712510	CMakeFiles/repasoMpi_punto_punto.dir/Debug/calcular_frecuencias_promedio_min_max.cpp.obj	cf9a2aa8d0b0da0d
+163	1967	7911633206313064	CMakeFiles/repaso_mpi_colectivo.dir/Debug/calcular_frecuencias_promedio_min_max.cpp.obj	873067d7de4d8d1b

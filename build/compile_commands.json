@@ -1,0 +1,74 @@
+[
+{
+  "directory": "C:/tools/Proyectos/mpi_repaso_1/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\repasoMpi_punto_punto.dir\\Debug\\main.cpp.obj -c C:\\tools\\Proyectos\\mpi_repaso_1\\main.cpp",
+  "file": "C:/tools/Proyectos/mpi_repaso_1/main.cpp",
+  "output": "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repasoMpi_punto_punto.dir/Debug/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_repaso_1/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\repasoMpi_punto_punto.dir\\Debug\\calcular_frecuencias_promedio_min_max.cpp.obj -c C:\\tools\\Proyectos\\mpi_repaso_1\\calcular_frecuencias_promedio_min_max.cpp",
+  "file": "C:/tools/Proyectos/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp",
+  "output": "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repasoMpi_punto_punto.dir/Debug/calcular_frecuencias_promedio_min_max.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_repaso_1/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\repasoMpi_punto_punto.dir\\Release\\main.cpp.obj -c C:\\tools\\Proyectos\\mpi_repaso_1\\main.cpp",
+  "file": "C:/tools/Proyectos/mpi_repaso_1/main.cpp",
+  "output": "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repasoMpi_punto_punto.dir/Release/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_repaso_1/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\repasoMpi_punto_punto.dir\\Release\\calcular_frecuencias_promedio_min_max.cpp.obj -c C:\\tools\\Proyectos\\mpi_repaso_1\\calcular_frecuencias_promedio_min_max.cpp",
+  "file": "C:/tools/Proyectos/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp",
+  "output": "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repasoMpi_punto_punto.dir/Release/calcular_frecuencias_promedio_min_max.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_repaso_1/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\repasoMpi_punto_punto.dir\\RelWithDebInfo\\main.cpp.obj -c C:\\tools\\Proyectos\\mpi_repaso_1\\main.cpp",
+  "file": "C:/tools/Proyectos/mpi_repaso_1/main.cpp",
+  "output": "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repasoMpi_punto_punto.dir/RelWithDebInfo/main.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_repaso_1/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\repasoMpi_punto_punto.dir\\RelWithDebInfo\\calcular_frecuencias_promedio_min_max.cpp.obj -c C:\\tools\\Proyectos\\mpi_repaso_1\\calcular_frecuencias_promedio_min_max.cpp",
+  "file": "C:/tools/Proyectos/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp",
+  "output": "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repasoMpi_punto_punto.dir/RelWithDebInfo/calcular_frecuencias_promedio_min_max.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_repaso_1/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\repaso_mpi_colectivo.dir\\Debug\\main_colectivo.cpp.obj -c C:\\tools\\Proyectos\\mpi_repaso_1\\main_colectivo.cpp",
+  "file": "C:/tools/Proyectos/mpi_repaso_1/main_colectivo.cpp",
+  "output": "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repaso_mpi_colectivo.dir/Debug/main_colectivo.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_repaso_1/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Debug\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -g -o CMakeFiles\\repaso_mpi_colectivo.dir\\Debug\\calcular_frecuencias_promedio_min_max.cpp.obj -c C:\\tools\\Proyectos\\mpi_repaso_1\\calcular_frecuencias_promedio_min_max.cpp",
+  "file": "C:/tools/Proyectos/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp",
+  "output": "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repaso_mpi_colectivo.dir/Debug/calcular_frecuencias_promedio_min_max.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_repaso_1/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\repaso_mpi_colectivo.dir\\Release\\main_colectivo.cpp.obj -c C:\\tools\\Proyectos\\mpi_repaso_1\\main_colectivo.cpp",
+  "file": "C:/tools/Proyectos/mpi_repaso_1/main_colectivo.cpp",
+  "output": "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repaso_mpi_colectivo.dir/Release/main_colectivo.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_repaso_1/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"Release\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O3 -DNDEBUG -o CMakeFiles\\repaso_mpi_colectivo.dir\\Release\\calcular_frecuencias_promedio_min_max.cpp.obj -c C:\\tools\\Proyectos\\mpi_repaso_1\\calcular_frecuencias_promedio_min_max.cpp",
+  "file": "C:/tools/Proyectos/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp",
+  "output": "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repaso_mpi_colectivo.dir/Release/calcular_frecuencias_promedio_min_max.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_repaso_1/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\repaso_mpi_colectivo.dir\\RelWithDebInfo\\main_colectivo.cpp.obj -c C:\\tools\\Proyectos\\mpi_repaso_1\\main_colectivo.cpp",
+  "file": "C:/tools/Proyectos/mpi_repaso_1/main_colectivo.cpp",
+  "output": "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repaso_mpi_colectivo.dir/RelWithDebInfo/main_colectivo.cpp.obj"
+},
+{
+  "directory": "C:/tools/Proyectos/mpi_repaso_1/build",
+  "command": "c:\\tools\\mingw64\\bin\\g++.exe -DFMT_SHARED -DCMAKE_INTDIR=\\\"RelWithDebInfo\\\" -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include -O2 -g -DNDEBUG -o CMakeFiles\\repaso_mpi_colectivo.dir\\RelWithDebInfo\\calcular_frecuencias_promedio_min_max.cpp.obj -c C:\\tools\\Proyectos\\mpi_repaso_1\\calcular_frecuencias_promedio_min_max.cpp",
+  "file": "C:/tools/Proyectos/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp",
+  "output": "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repaso_mpi_colectivo.dir/RelWithDebInfo/calcular_frecuencias_promedio_min_max.cpp.obj"
+}
+]
