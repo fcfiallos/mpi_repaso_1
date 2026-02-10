@@ -261,8 +261,8 @@
 	"kind" : "cmakeFiles",
 	"paths" : 
 	{
-		"build" : "C:/tools/Proyectos/mpi_repaso_1/build",
-		"source" : "C:/tools/Proyectos/mpi_repaso_1"
+		"build" : "E:/paralela/mpi_repaso_1/build",
+		"source" : "E:/paralela/mpi_repaso_1"
 	},
 	"version" : 
 	{

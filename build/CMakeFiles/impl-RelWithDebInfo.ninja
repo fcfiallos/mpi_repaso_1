@@ -43,7 +43,7 @@ include CMakeFiles/common.ninja
 
 build cmake_object_order_depends_target_repasoMpi_punto_punto_RELWITHDEBINFO: phony || .
 
-build CMakeFiles/repasoMpi_punto_punto.dir/RelWithDebInfo/main.cpp.obj: CXX_COMPILER__repasoMpi_punto_punto_unscanned_RelWithDebInfo C$:/tools/Proyectos/mpi_repaso_1/main.cpp || cmake_object_order_depends_target_repasoMpi_punto_punto_RELWITHDEBINFO
+build CMakeFiles/repasoMpi_punto_punto.dir/RelWithDebInfo/main.cpp.obj: CXX_COMPILER__repasoMpi_punto_punto_unscanned_RelWithDebInfo E$:/paralela/mpi_repaso_1/main.cpp || cmake_object_order_depends_target_repasoMpi_punto_punto_RELWITHDEBINFO
   CONFIG = RelWithDebInfo
   DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"RelWithDebInfo\"
   DEP_FILE = CMakeFiles\repasoMpi_punto_punto.dir\RelWithDebInfo\main.cpp.obj.d
@@ -52,7 +52,7 @@ build CMakeFiles/repasoMpi_punto_punto.dir/RelWithDebInfo/main.cpp.obj: CXX_COMP
   OBJECT_DIR = CMakeFiles\repasoMpi_punto_punto.dir\RelWithDebInfo
   OBJECT_FILE_DIR = CMakeFiles\repasoMpi_punto_punto.dir\RelWithDebInfo
 
-build CMakeFiles/repasoMpi_punto_punto.dir/RelWithDebInfo/calcular_frecuencias_promedio_min_max.cpp.obj: CXX_COMPILER__repasoMpi_punto_punto_unscanned_RelWithDebInfo C$:/tools/Proyectos/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp || cmake_object_order_depends_target_repasoMpi_punto_punto_RELWITHDEBINFO
+build CMakeFiles/repasoMpi_punto_punto.dir/RelWithDebInfo/calcular_frecuencias_promedio_min_max.cpp.obj: CXX_COMPILER__repasoMpi_punto_punto_unscanned_RelWithDebInfo E$:/paralela/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp || cmake_object_order_depends_target_repasoMpi_punto_punto_RELWITHDEBINFO
   CONFIG = RelWithDebInfo
   DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"RelWithDebInfo\"
   DEP_FILE = CMakeFiles\repasoMpi_punto_punto.dir\RelWithDebInfo\calcular_frecuencias_promedio_min_max.cpp.obj.d
@@ -74,7 +74,7 @@ build RelWithDebInfo/repasoMpi_punto_punto.exe: CXX_EXECUTABLE_LINKER__repasoMpi
   FLAGS = -O2 -g -DNDEBUG
   LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a  c:/oneAPI/mpi/latest/lib/impi.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\repasoMpi_punto_punto.dir\RelWithDebInfo
-  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\Proyectos\mpi_repaso_1\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/Proyectos/mpi_repaso_1/build/RelWithDebInfo/repasoMpi_punto_punto.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D E:\paralela\mpi_repaso_1\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary E:/paralela/mpi_repaso_1/build/RelWithDebInfo/repasoMpi_punto_punto.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
   PRE_LINK = cd .
   TARGET_FILE = RelWithDebInfo\repasoMpi_punto_punto.exe
   TARGET_IMPLIB = RelWithDebInfo\librepasoMpi_punto_punto.dll.a
@@ -89,7 +89,7 @@ build RelWithDebInfo/repasoMpi_punto_punto.exe: CXX_EXECUTABLE_LINKER__repasoMpi
 
 build cmake_object_order_depends_target_repaso_mpi_colectivo_RELWITHDEBINFO: phony || .
 
-build CMakeFiles/repaso_mpi_colectivo.dir/RelWithDebInfo/main_colectivo.cpp.obj: CXX_COMPILER__repaso_mpi_colectivo_unscanned_RelWithDebInfo C$:/tools/Proyectos/mpi_repaso_1/main_colectivo.cpp || cmake_object_order_depends_target_repaso_mpi_colectivo_RELWITHDEBINFO
+build CMakeFiles/repaso_mpi_colectivo.dir/RelWithDebInfo/main_colectivo.cpp.obj: CXX_COMPILER__repaso_mpi_colectivo_unscanned_RelWithDebInfo E$:/paralela/mpi_repaso_1/main_colectivo.cpp || cmake_object_order_depends_target_repaso_mpi_colectivo_RELWITHDEBINFO
   CONFIG = RelWithDebInfo
   DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"RelWithDebInfo\"
   DEP_FILE = CMakeFiles\repaso_mpi_colectivo.dir\RelWithDebInfo\main_colectivo.cpp.obj.d
@@ -98,7 +98,7 @@ build CMakeFiles/repaso_mpi_colectivo.dir/RelWithDebInfo/main_colectivo.cpp.obj:
   OBJECT_DIR = CMakeFiles\repaso_mpi_colectivo.dir\RelWithDebInfo
   OBJECT_FILE_DIR = CMakeFiles\repaso_mpi_colectivo.dir\RelWithDebInfo
 
-build CMakeFiles/repaso_mpi_colectivo.dir/RelWithDebInfo/calcular_frecuencias_promedio_min_max.cpp.obj: CXX_COMPILER__repaso_mpi_colectivo_unscanned_RelWithDebInfo C$:/tools/Proyectos/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp || cmake_object_order_depends_target_repaso_mpi_colectivo_RELWITHDEBINFO
+build CMakeFiles/repaso_mpi_colectivo.dir/RelWithDebInfo/calcular_frecuencias_promedio_min_max.cpp.obj: CXX_COMPILER__repaso_mpi_colectivo_unscanned_RelWithDebInfo E$:/paralela/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp || cmake_object_order_depends_target_repaso_mpi_colectivo_RELWITHDEBINFO
   CONFIG = RelWithDebInfo
   DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"RelWithDebInfo\"
   DEP_FILE = CMakeFiles\repaso_mpi_colectivo.dir\RelWithDebInfo\calcular_frecuencias_promedio_min_max.cpp.obj.d
@@ -120,11 +120,52 @@ build RelWithDebInfo/repaso_mpi_colectivo.exe: CXX_EXECUTABLE_LINKER__repaso_mpi
   FLAGS = -O2 -g -DNDEBUG
   LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a  c:/oneAPI/mpi/latest/lib/impi.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\repaso_mpi_colectivo.dir\RelWithDebInfo
-  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\Proyectos\mpi_repaso_1\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/Proyectos/mpi_repaso_1/build/RelWithDebInfo/repaso_mpi_colectivo.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D E:\paralela\mpi_repaso_1\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary E:/paralela/mpi_repaso_1/build/RelWithDebInfo/repaso_mpi_colectivo.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
   PRE_LINK = cd .
   TARGET_FILE = RelWithDebInfo\repaso_mpi_colectivo.exe
   TARGET_IMPLIB = RelWithDebInfo\librepaso_mpi_colectivo.dll.a
   TARGET_PDB = repaso_mpi_colectivo.exe.dbg
+
+# =============================================================================
+# Object build statements for EXECUTABLE target practica_p_p
+
+
+#############################################
+# Order-only phony target for practica_p_p
+
+build cmake_object_order_depends_target_practica_p_p_RELWITHDEBINFO: phony || .
+
+build CMakeFiles/practica_p_p.dir/RelWithDebInfo/main_vectores_indices_cercanos.cpp.obj: CXX_COMPILER__practica_p_p_unscanned_RelWithDebInfo E$:/paralela/mpi_repaso_1/main_vectores_indices_cercanos.cpp || cmake_object_order_depends_target_practica_p_p_RELWITHDEBINFO
+  CONFIG = RelWithDebInfo
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"RelWithDebInfo\"
+  DEP_FILE = CMakeFiles\practica_p_p.dir\RelWithDebInfo\main_vectores_indices_cercanos.cpp.obj.d
+  FLAGS = -O2 -g -DNDEBUG
+  INCLUDES = -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\practica_p_p.dir\RelWithDebInfo
+  OBJECT_FILE_DIR = CMakeFiles\practica_p_p.dir\RelWithDebInfo
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target practica_p_p
+
+
+#############################################
+# Link the executable RelWithDebInfo\practica_p_p.exe
+
+build RelWithDebInfo/practica_p_p.exe: CXX_EXECUTABLE_LINKER__practica_p_p_RelWithDebInfo CMakeFiles/practica_p_p.dir/RelWithDebInfo/main_vectores_indices_cercanos.cpp.obj | C$:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a c$:/oneAPI/mpi/latest/lib/impi.lib
+  CONFIG = RelWithDebInfo
+  FLAGS = -O2 -g -DNDEBUG
+  LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a  c:/oneAPI/mpi/latest/lib/impi.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\practica_p_p.dir\RelWithDebInfo
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D E:\paralela\mpi_repaso_1\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary E:/paralela/mpi_repaso_1/build/RelWithDebInfo/practica_p_p.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  PRE_LINK = cd .
+  TARGET_FILE = RelWithDebInfo\practica_p_p.exe
+  TARGET_IMPLIB = RelWithDebInfo\libpractica_p_p.dll.a
+  TARGET_PDB = practica_p_p.exe.dbg
+
+build practica_p_p.exe$:RelWithDebInfo: phony RelWithDebInfo/practica_p_p.exe
+
+build practica_p_p$:RelWithDebInfo: phony RelWithDebInfo/practica_p_p.exe
 
 build repasoMpi_punto_punto.exe$:RelWithDebInfo: phony RelWithDebInfo/repasoMpi_punto_punto.exe
 
@@ -136,9 +177,9 @@ build repaso_mpi_colectivo$:RelWithDebInfo: phony RelWithDebInfo/repaso_mpi_cole
 
 
 #############################################
-# Folder: C:/tools/Proyectos/mpi_repaso_1/build
+# Folder: E:/paralela/mpi_repaso_1/build
 
-build all$:RelWithDebInfo: phony RelWithDebInfo/repasoMpi_punto_punto.exe RelWithDebInfo/repaso_mpi_colectivo.exe
+build all$:RelWithDebInfo: phony RelWithDebInfo/repasoMpi_punto_punto.exe RelWithDebInfo/repaso_mpi_colectivo.exe RelWithDebInfo/practica_p_p.exe
 
 
 #############################################

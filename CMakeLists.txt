@@ -27,8 +27,8 @@ target_link_libraries(repaso_mpi_colectivo PRIVATE
     fmt::fmt
     ${MPI_LIB}/impi.lib) # errores en el .h si no encuentra esa configuracion
 
-# add_executable(practica_p_p matrices_mult_punto_punto.cpp)
+add_executable(practica_p_p main_vectores_indices_cercanos.cpp)
 
-# target_link_libraries(practica_p_p PRIVATE 
-#     fmt::fmt
-#     ${MPI_LIB}/impi.lib)
+target_link_libraries(practica_p_p PRIVATE 
+    fmt::fmt
+    ${MPI_LIB}/impi.lib)

@@ -6,6 +6,10 @@
 
 include CMakeFiles/impl-RelWithDebInfo.ninja
 
+build practica_p_p: phony RelWithDebInfo/practica_p_p.exe
+
+build practica_p_p.exe: phony RelWithDebInfo/practica_p_p.exe
+
 build repasoMpi_punto_punto: phony RelWithDebInfo/repasoMpi_punto_punto.exe
 
 build repasoMpi_punto_punto.exe: phony RelWithDebInfo/repasoMpi_punto_punto.exe
@@ -16,7 +20,7 @@ build repaso_mpi_colectivo.exe: phony RelWithDebInfo/repaso_mpi_colectivo.exe
 
 
 #############################################
-# Folder: C:/tools/Proyectos/mpi_repaso_1/build
+# Folder: E:/paralela/mpi_repaso_1/build
 
 build all: phony all$:RelWithDebInfo
 

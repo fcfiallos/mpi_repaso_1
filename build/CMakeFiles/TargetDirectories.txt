@@ -1,4 +1,5 @@
-C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repasoMpi_punto_punto.dir
-C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/repaso_mpi_colectivo.dir
-C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/edit_cache.dir
-C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/rebuild_cache.dir
+E:/paralela/mpi_repaso_1/build/CMakeFiles/repasoMpi_punto_punto.dir
+E:/paralela/mpi_repaso_1/build/CMakeFiles/repaso_mpi_colectivo.dir
+E:/paralela/mpi_repaso_1/build/CMakeFiles/practica_p_p.dir
+E:/paralela/mpi_repaso_1/build/CMakeFiles/edit_cache.dir
+E:/paralela/mpi_repaso_1/build/CMakeFiles/rebuild_cache.dir

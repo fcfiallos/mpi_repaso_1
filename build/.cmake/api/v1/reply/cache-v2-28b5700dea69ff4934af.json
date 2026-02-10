@@ -43,7 +43,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "c:/tools/Proyectos/mpi_repaso_1/build"
+			"value" : "e:/paralela/mpi_repaso_1/build"
 		},
 		{
 			"name" : "CMAKE_CACHE_MAJOR_VERSION",
@@ -575,7 +575,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "C:/tools/Proyectos/mpi_repaso_1/build/CMakeFiles/pkgRedirects"
+			"value" : "E:/paralela/mpi_repaso_1/build/CMakeFiles/pkgRedirects"
 		},
 		{
 			"name" : "CMAKE_GENERATOR",
@@ -647,7 +647,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "C:/tools/Proyectos/mpi_repaso_1"
+			"value" : "E:/paralela/mpi_repaso_1"
 		},
 		{
 			"name" : "CMAKE_INSTALL_PREFIX",
@@ -1579,7 +1579,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "C:/tools/Proyectos/mpi_repaso_1/build"
+			"value" : "E:/paralela/mpi_repaso_1/build"
 		},
 		{
 			"name" : "repasoMPI_IS_TOP_LEVEL",
@@ -1603,7 +1603,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "C:/tools/Proyectos/mpi_repaso_1"
+			"value" : "E:/paralela/mpi_repaso_1"
 		}
 	],
 	"kind" : "cache",

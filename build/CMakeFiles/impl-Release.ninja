@@ -43,7 +43,7 @@ include CMakeFiles/common.ninja
 
 build cmake_object_order_depends_target_repasoMpi_punto_punto_RELEASE: phony || .
 
-build CMakeFiles/repasoMpi_punto_punto.dir/Release/main.cpp.obj: CXX_COMPILER__repasoMpi_punto_punto_unscanned_Release C$:/tools/Proyectos/mpi_repaso_1/main.cpp || cmake_object_order_depends_target_repasoMpi_punto_punto_RELEASE
+build CMakeFiles/repasoMpi_punto_punto.dir/Release/main.cpp.obj: CXX_COMPILER__repasoMpi_punto_punto_unscanned_Release E$:/paralela/mpi_repaso_1/main.cpp || cmake_object_order_depends_target_repasoMpi_punto_punto_RELEASE
   CONFIG = Release
   DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Release\"
   DEP_FILE = CMakeFiles\repasoMpi_punto_punto.dir\Release\main.cpp.obj.d
@@ -52,7 +52,7 @@ build CMakeFiles/repasoMpi_punto_punto.dir/Release/main.cpp.obj: CXX_COMPILER__r
   OBJECT_DIR = CMakeFiles\repasoMpi_punto_punto.dir\Release
   OBJECT_FILE_DIR = CMakeFiles\repasoMpi_punto_punto.dir\Release
 
-build CMakeFiles/repasoMpi_punto_punto.dir/Release/calcular_frecuencias_promedio_min_max.cpp.obj: CXX_COMPILER__repasoMpi_punto_punto_unscanned_Release C$:/tools/Proyectos/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp || cmake_object_order_depends_target_repasoMpi_punto_punto_RELEASE
+build CMakeFiles/repasoMpi_punto_punto.dir/Release/calcular_frecuencias_promedio_min_max.cpp.obj: CXX_COMPILER__repasoMpi_punto_punto_unscanned_Release E$:/paralela/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp || cmake_object_order_depends_target_repasoMpi_punto_punto_RELEASE
   CONFIG = Release
   DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Release\"
   DEP_FILE = CMakeFiles\repasoMpi_punto_punto.dir\Release\calcular_frecuencias_promedio_min_max.cpp.obj.d
@@ -74,7 +74,7 @@ build Release/repasoMpi_punto_punto.exe: CXX_EXECUTABLE_LINKER__repasoMpi_punto_
   FLAGS = -O3 -DNDEBUG
   LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a  c:/oneAPI/mpi/latest/lib/impi.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\repasoMpi_punto_punto.dir\Release
-  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\Proyectos\mpi_repaso_1\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/Proyectos/mpi_repaso_1/build/Release/repasoMpi_punto_punto.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D E:\paralela\mpi_repaso_1\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary E:/paralela/mpi_repaso_1/build/Release/repasoMpi_punto_punto.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
   PRE_LINK = cd .
   TARGET_FILE = Release\repasoMpi_punto_punto.exe
   TARGET_IMPLIB = Release\librepasoMpi_punto_punto.dll.a
@@ -89,7 +89,7 @@ build Release/repasoMpi_punto_punto.exe: CXX_EXECUTABLE_LINKER__repasoMpi_punto_
 
 build cmake_object_order_depends_target_repaso_mpi_colectivo_RELEASE: phony || .
 
-build CMakeFiles/repaso_mpi_colectivo.dir/Release/main_colectivo.cpp.obj: CXX_COMPILER__repaso_mpi_colectivo_unscanned_Release C$:/tools/Proyectos/mpi_repaso_1/main_colectivo.cpp || cmake_object_order_depends_target_repaso_mpi_colectivo_RELEASE
+build CMakeFiles/repaso_mpi_colectivo.dir/Release/main_colectivo.cpp.obj: CXX_COMPILER__repaso_mpi_colectivo_unscanned_Release E$:/paralela/mpi_repaso_1/main_colectivo.cpp || cmake_object_order_depends_target_repaso_mpi_colectivo_RELEASE
   CONFIG = Release
   DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Release\"
   DEP_FILE = CMakeFiles\repaso_mpi_colectivo.dir\Release\main_colectivo.cpp.obj.d
@@ -98,7 +98,7 @@ build CMakeFiles/repaso_mpi_colectivo.dir/Release/main_colectivo.cpp.obj: CXX_CO
   OBJECT_DIR = CMakeFiles\repaso_mpi_colectivo.dir\Release
   OBJECT_FILE_DIR = CMakeFiles\repaso_mpi_colectivo.dir\Release
 
-build CMakeFiles/repaso_mpi_colectivo.dir/Release/calcular_frecuencias_promedio_min_max.cpp.obj: CXX_COMPILER__repaso_mpi_colectivo_unscanned_Release C$:/tools/Proyectos/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp || cmake_object_order_depends_target_repaso_mpi_colectivo_RELEASE
+build CMakeFiles/repaso_mpi_colectivo.dir/Release/calcular_frecuencias_promedio_min_max.cpp.obj: CXX_COMPILER__repaso_mpi_colectivo_unscanned_Release E$:/paralela/mpi_repaso_1/calcular_frecuencias_promedio_min_max.cpp || cmake_object_order_depends_target_repaso_mpi_colectivo_RELEASE
   CONFIG = Release
   DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Release\"
   DEP_FILE = CMakeFiles\repaso_mpi_colectivo.dir\Release\calcular_frecuencias_promedio_min_max.cpp.obj.d
@@ -120,11 +120,52 @@ build Release/repaso_mpi_colectivo.exe: CXX_EXECUTABLE_LINKER__repaso_mpi_colect
   FLAGS = -O3 -DNDEBUG
   LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a  c:/oneAPI/mpi/latest/lib/impi.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\repaso_mpi_colectivo.dir\Release
-  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D C:\tools\Proyectos\mpi_repaso_1\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary C:/tools/Proyectos/mpi_repaso_1/build/Release/repaso_mpi_colectivo.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D E:\paralela\mpi_repaso_1\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary E:/paralela/mpi_repaso_1/build/Release/repaso_mpi_colectivo.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
   PRE_LINK = cd .
   TARGET_FILE = Release\repaso_mpi_colectivo.exe
   TARGET_IMPLIB = Release\librepaso_mpi_colectivo.dll.a
   TARGET_PDB = repaso_mpi_colectivo.exe.dbg
+
+# =============================================================================
+# Object build statements for EXECUTABLE target practica_p_p
+
+
+#############################################
+# Order-only phony target for practica_p_p
+
+build cmake_object_order_depends_target_practica_p_p_RELEASE: phony || .
+
+build CMakeFiles/practica_p_p.dir/Release/main_vectores_indices_cercanos.cpp.obj: CXX_COMPILER__practica_p_p_unscanned_Release E$:/paralela/mpi_repaso_1/main_vectores_indices_cercanos.cpp || cmake_object_order_depends_target_practica_p_p_RELEASE
+  CONFIG = Release
+  DEFINES = -DFMT_SHARED -DCMAKE_INTDIR=\"Release\"
+  DEP_FILE = CMakeFiles\practica_p_p.dir\Release\main_vectores_indices_cercanos.cpp.obj.d
+  FLAGS = -O3 -DNDEBUG
+  INCLUDES = -Ic:/oneAPI/mpi/latest/include -Ic:/tools/vcpkg/installed/x64-mingw-dynamic/include -isystem C:/tools/vcpkg/installed/x64-mingw-dynamic/include
+  OBJECT_DIR = CMakeFiles\practica_p_p.dir\Release
+  OBJECT_FILE_DIR = CMakeFiles\practica_p_p.dir\Release
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target practica_p_p
+
+
+#############################################
+# Link the executable Release\practica_p_p.exe
+
+build Release/practica_p_p.exe: CXX_EXECUTABLE_LINKER__practica_p_p_Release CMakeFiles/practica_p_p.dir/Release/main_vectores_indices_cercanos.cpp.obj | C$:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a c$:/oneAPI/mpi/latest/lib/impi.lib
+  CONFIG = Release
+  FLAGS = -O3 -DNDEBUG
+  LINK_LIBRARIES = C:/tools/vcpkg/installed/x64-mingw-dynamic/lib/libfmt.dll.a  c:/oneAPI/mpi/latest/lib/impi.lib  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
+  OBJECT_DIR = CMakeFiles\practica_p_p.dir\Release
+  POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D E:\paralela\mpi_repaso_1\build && C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -noprofile -executionpolicy Bypass -file c:/tools/vcpkg/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary E:/paralela/mpi_repaso_1/build/Release/practica_p_p.exe -installedDir c:/tools/vcpkg/installed/x64-mingw-dynamic/bin -OutVariable out"
+  PRE_LINK = cd .
+  TARGET_FILE = Release\practica_p_p.exe
+  TARGET_IMPLIB = Release\libpractica_p_p.dll.a
+  TARGET_PDB = practica_p_p.exe.dbg
+
+build practica_p_p.exe$:Release: phony Release/practica_p_p.exe
+
+build practica_p_p$:Release: phony Release/practica_p_p.exe
 
 build repasoMpi_punto_punto.exe$:Release: phony Release/repasoMpi_punto_punto.exe
 
@@ -136,9 +177,9 @@ build repaso_mpi_colectivo$:Release: phony Release/repaso_mpi_colectivo.exe
 
 
 #############################################
-# Folder: C:/tools/Proyectos/mpi_repaso_1/build
+# Folder: E:/paralela/mpi_repaso_1/build
 
-build all$:Release: phony Release/repasoMpi_punto_punto.exe Release/repaso_mpi_colectivo.exe
+build all$:Release: phony Release/repasoMpi_punto_punto.exe Release/repaso_mpi_colectivo.exe Release/practica_p_p.exe
 
 
 #############################################

@@ -16,7 +16,8 @@
 					"targetIndexes" : 
 					[
 						0,
-						1
+						1,
+						2
 					]
 				}
 			],
@@ -32,12 +33,20 @@
 					"targetIndexes" : 
 					[
 						0,
-						1
+						1,
+						2
 					]
 				}
 			],
 			"targets" : 
 			[
+				{
+					"directoryIndex" : 0,
+					"id" : "practica_p_p::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-practica_p_p-Debug-f98e6cd5fa05ff35af59.json",
+					"name" : "practica_p_p",
+					"projectIndex" : 0
+				},
 				{
 					"directoryIndex" : 0,
 					"id" : "repasoMpi_punto_punto::@6890427a1f51a3e7e1df",
@@ -69,7 +78,8 @@
 					"targetIndexes" : 
 					[
 						0,
-						1
+						1,
+						2
 					]
 				}
 			],
@@ -85,12 +95,20 @@
 					"targetIndexes" : 
 					[
 						0,
-						1
+						1,
+						2
 					]
 				}
 			],
 			"targets" : 
 			[
+				{
+					"directoryIndex" : 0,
+					"id" : "practica_p_p::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-practica_p_p-Release-ed163e28251b75462335.json",
+					"name" : "practica_p_p",
+					"projectIndex" : 0
+				},
 				{
 					"directoryIndex" : 0,
 					"id" : "repasoMpi_punto_punto::@6890427a1f51a3e7e1df",
@@ -122,7 +140,8 @@
 					"targetIndexes" : 
 					[
 						0,
-						1
+						1,
+						2
 					]
 				}
 			],
@@ -138,12 +157,20 @@
 					"targetIndexes" : 
 					[
 						0,
-						1
+						1,
+						2
 					]
 				}
 			],
 			"targets" : 
 			[
+				{
+					"directoryIndex" : 0,
+					"id" : "practica_p_p::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-practica_p_p-RelWithDebInfo-b6efc0398d68a1f78e05.json",
+					"name" : "practica_p_p",
+					"projectIndex" : 0
+				},
 				{
 					"directoryIndex" : 0,
 					"id" : "repasoMpi_punto_punto::@6890427a1f51a3e7e1df",
@@ -164,8 +191,8 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "C:/tools/Proyectos/mpi_repaso_1/build",
-		"source" : "C:/tools/Proyectos/mpi_repaso_1"
+		"build" : "E:/paralela/mpi_repaso_1/build",
+		"source" : "E:/paralela/mpi_repaso_1"
 	},
 	"version" : 
 	{

@@ -5,7 +5,7 @@
 	],
 	"InstallScripts" : 
 	[
-		"C:/tools/Proyectos/mpi_repaso_1/build/cmake_install.cmake"
+		"E:/paralela/mpi_repaso_1/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }
